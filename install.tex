@@ -1,0 +1,28 @@
+npx create-next-app@latest
+npm install @react-icons/all-files --save
+npm install clsx
+npm install tailwind-variants
+npm install lucide-react
+npm install react-icons
+npm install -D tailwindcss@3 postcss autoprefixer
+npx tailwindcss init -p
+npm remove @tailwindcss/postcss @tailwindcss/node
+npm remove tailwindcss
+npm list tailwindcss
+npm install onnxruntime-web
+npm install @tensorflow/tfjs @tensorflow-models/coco-ssd
+npm install @mui/material @emotion/react @emotion/styled @mui/icons-material
+npm i --save-dev @types/mui__icons-material
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx}",
+    "./pages/**/*.{js,ts,jsx,tsx}",
+    "./components/**/*.{js,ts,jsx,tsx}",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+};

@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+* {
+  font-size: 16px;
+  font-weight: bold;
+}
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
