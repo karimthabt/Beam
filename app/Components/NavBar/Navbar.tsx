@@ -11,18 +11,15 @@ export default function Navbar() {
 
   return (
     <nav className="w-full bg-gradient-to-r from-yellow-600 to-amber-500 shadow-lg">
-      <div className="container mx-auto px-4 py-4">
-        <div className="flex items-center justify-between">
+      <div className="container ">
+        <div className="flex items-center justify-around p-1">
           {/* الشعار */}
           <div className="flex items-center space-x-3">
-            <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+            <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center ">
               <span className="text-yellow-600 font-bold text-xl">⚡</span>
             </div>
             <div>
               <span className="text-white font-bold text-xl block">شعاع</span>
-              <span className="text-yellow-100 text-sm block">
-                نظام مراقبة الطاقة
-              </span>
             </div>
           </div>
 
